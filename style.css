@@ -1,0 +1,146 @@
+/* custom font and colors */ 
+
+body { 
+  background: rgb(240, 248, 255); /* bleu très clair */
+  color: rgb(40, 50, 60);
+  font-family: "Faustina", serif;
+  font-size: 18px;
+}
+
+h1 { 
+  color: rgb(70, 130, 180); /* bleu acier */
+  font-size: 35px;
+} 
+
+h2 {
+  color: rgb(70, 130, 180);
+  font-size: 23px;
+}
+
+h1, h2 {
+  font-family: "Roboto Flex", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(135, 206, 235); /* bleu ciel */
+}
+
+a:hover { 
+  color: rgb(255, 99, 132); /* petit contraste sympa (rose/rouge doux) */
+}
+
+
+/* custom design with class */ 
+
+.container { 
+  width: 700px;
+  margin: 40px auto;
+}	
+
+@media (max-width: 750px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(135, 206, 235, 0.2); /* ombre bleutée */
+  border-radius: 6px;
+  margin: 20px 0px;
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.btn-grey {
+  background-color: rgb(135, 206, 235); /* bleu ciel */
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+
+.btn-grey:hover { 
+  background-color: rgb(70, 130, 180); /* bleu plus foncé */
+  color: white;
+}
+
+.list-inline {
+  list-style: none;
+  text-align: center;
+  padding-left: 0px;
+}
+
+.list-inline li { 
+  display: inline;
+  padding: 10px;
+}
+
+.list-inline i { 
+  font-size: 50px;
+  color: rgb(135, 206, 235);
+}
+
+#intro p { 
+  margin-bottom: 50px;
+}
+
+.subscribe-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.subscribe-card input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333;
+}
+
+.subscribe-card input::placeholder {
+    color: #ccc;
+}
+
+.subscribe-button {
+    background-color: rgb(70, 130, 180); /* bleu acier */
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.subscribe-button:hover {
+    background-color: rgb(135, 206, 235); /* bleu ciel plus clair pour le hover */
+    transform: scale(1.05);
+}
+
+.subscribe-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    background-color: white; /* fond blanc */
+    padding: 40px; /* espace intérieur */
+    border-radius: 6px; /* coins arrondis */
+    box-shadow: 0px 10px 30px rgba(135, 206, 235, 0.2); /* ombre */
+    margin: 20px 0px; /* espace entre les blocs */
+}
